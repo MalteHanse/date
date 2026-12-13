@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Little Question</title>
+  <meta name="description" content="I have a question for you 💌">
+  <meta property="og:title" content="A Little Question">
+  <meta property="og:description" content="I have a question for you 💌">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <!-- 1. Ask out + "Are you sure?" loop -->
+    <section id="ask" class="screen active">
+      <div class="emoji" id="ask-emoji">💌</div>
+      <h1 id="ask-text"></h1>
+      <div class="buttons">
+        <button id="yes" class="btn primary"></button>
+        <button id="no" class="btn ghost"></button>
+      </div>
+    </section>
+
+    <!-- 2. Before or after New Year -->
+    <section id="when" class="screen">
+      <div class="emoji">🎉</div>
+      <h1 id="when-text"></h1>
+      <div class="buttons">
+        <button id="before" class="btn primary"></button>
+        <button id="after" class="btn primary"></button>
+      </div>
+    </section>
+
+    <!-- 3. Pick a day -->
+    <section id="pick" class="screen">
+      <div class="emoji">📅</div>
+      <h1 id="pick-text"></h1>
+      <input type="date" id="day">
+      <div class="buttons">
+        <button id="confirm" class="btn primary" disabled></button>
+      </div>
+      <button id="back" class="link">← back</button>
+    </section>
+
+    <!-- 4. Done -->
+    <section id="done" class="screen">
+      <div class="emoji">🥳</div>
+      <h1 id="done-text"></h1>
+      <p id="done-day" class="day"></p>
+      <p id="screenshot" class="hint"></p>
+    </section>
+  </main>
+
+  <div id="confetti" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

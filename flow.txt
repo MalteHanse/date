@@ -1,0 +1,63 @@
+PAGE FLOW
+=========
+This replaces the "FINAL SCREEN" section in questions-tree.txt.
+The question tree (Q ... Q-BB) and the 8 DATE leaves stay as they are.
+For the leaves, only "Activity" and "Message" are used now; "When/where" is dropped,
+because she picks the day herself at the end.
+
+  1. ASK OUT  ->  2. "ARE YOU SURE?" LOOP (only if she presses No)
+              ->  3. QUESTION TREE (3 questions)  ->  4. RESULT (the date activity)
+              ->  5. BEFORE OR AFTER NEW YEAR?  ->  6. PICK A DAY  ->  7. DONE
+
+
+1. ASK OUT (first screen)
+-------------------------
+Question:    Will you go on a date with me?   e.g. "Will you go on a date with me?"
+Yes button:  Yes, let's do it!
+No button:   Ew, no thanks.
+Yes -> step 3. No -> step 2.
+
+
+2. "ARE YOU SURE?" LOOP
+-----------------------
+Each time she presses No, the next line appears. The buttons stay where they are.
+Yes at any point -> step 3.
+After the last line, a No restarts at line 1 (or fill in your own ending: ______________).
+
+No #1:  Are you sure?   e.g. "Are you sure?"
+No #2:  Really sure?   e.g. "Really sure?"
+No #3:  Think about it one more time...🥺   e.g. "Think about it one more time..."
+
+
+3. QUESTION TREE
+----------------
+-> see questions-tree.txt
+
+
+4. RESULT
+---------
+Text: Perfect, so it's [Activity]!   e.g. "Perfect, so it's [Activity]!"
+(The leaf's Message is shown underneath.)
+
+
+5. BEFORE OR AFTER NEW YEAR?
+----------------------------
+Question:        Before or after New Year's?
+Before button:   ____________________   -> she can choose: tomorrow to Dec 31, 2026
+After button:    ____________________   -> she can choose: Jan 1, 2027 to ____________ (latest date?)
+
+
+6. PICK A DAY
+-------------
+Date input, limited to the range from step 5.
+Text above it:   Which day works for you?   e.g. "Which day works for you?"
+Confirm button:  ____________________
+
+
+7. DONE
+-------
+Text: It's a date! [Activity] on [day]🥳   e.g. "It's a date! [Activity] on [day] 💛"
+How do you find out what she picked?
+  [x] She sends you a screenshot (the page asks her to)
+  [ ] A "Send to [your name]" button opens a WhatsApp/iMessage message with her answers
+  [ ] Other: ______________

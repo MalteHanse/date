@@ -1,21 +1,21 @@
 // All texts live here, so they're easy to change.
 const TEXT = {
-  question: "Will you go on a date with me?",
-  yes: "Yes, let's do it!",
-  no: "Ew, no thanks.",
+  question: "Vil du gå på date med mig?",
+  yes: "Ja, lad os gøre det!",
+  no: "Ad, nej tak.",
   // Shown one after another each time she presses No; then it starts over.
   areYouSure: [
-    "Are you sure?",
-    "Really sure?",
-    "Think about it one more time...🥺",
+    "Er du sikker?",
+    "Helt sikker?",
+    "Tænk lige over det én gang til...🥺",
   ],
-  when: "Before or after New Year's?",
-  before: "Before 🎄",
-  after: "After 🎆",
-  pick: "Which day works for you?",
-  confirm: "That's the one!",
-  done: "It's a date! 🥳",
-  screenshot: "Send me a screenshot of this 📸",
+  when: "Før eller efter nytår?",
+  before: "Før 🎄",
+  after: "Efter 🎆",
+  pick: "Hvilken dag passer dig?",
+  confirm: "Den dag tager vi!",
+  done: "Det er en date! 🥳",
+  screenshot: "Send mig et screenshot af det her 📸",
 };
 
 // Latest day she can pick when choosing "after New Year's".
@@ -61,7 +61,7 @@ $("confirm").textContent = TEXT.confirm;
 $("done-text").textContent = TEXT.done;
 $("screenshot").textContent = TEXT.screenshot;
 
-// 1. Ask + "Are you sure?" loop
+// 1. Ask + "Er du sikker?" loop
 let noCount = 0;
 $("no").addEventListener("click", () => {
   const h = $("ask-text");
@@ -117,7 +117,7 @@ $("back").addEventListener("click", () => show("when"));
 $("confirm").addEventListener("click", () => {
   const [y, m, d] = $("day").value.split("-").map(Number);
   const date = new Date(y, m - 1, d);
-  $("done-day").textContent = date.toLocaleDateString("en-GB", {
+  $("done-day").textContent = date.toLocaleDateString("da-DK", {
     weekday: "long",
     day: "numeric",
     month: "long",
